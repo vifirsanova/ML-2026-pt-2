@@ -1,0 +1,17 @@
+# Install only the integration used by the corresponding notebook section.
+numpy
+requests
+sentence-transformers
+chromadb
+qdrant-client
+redis
+llama-index-core
+llama-index-llms-ollama
+llama-index-embeddings-ollama
+langchain-core
+langchain-ollama
+langgraph
+typing_extensions
+deepagents
+ragas
+openai

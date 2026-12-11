@@ -1,0 +1,16 @@
+numpy>=1.26
+requests>=2.31
+openai>=1.30
+sentence-transformers>=3.0
+chromadb>=0.5
+qdrant-client>=1.9
+redis>=5.0
+llama-index-core>=0.12
+llama-index-llms-ollama>=0.5
+llama-index-embeddings-ollama>=0.4
+langchain-core>=0.3
+langchain-ollama>=0.2
+langgraph>=0.2
+deepagents>=0.2
+ragas>=0.4
+typing-extensions>=4.10
