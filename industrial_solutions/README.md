@@ -19,6 +19,3 @@ python scripts/ollama_chat.py
 ```
 
 Ollama/Redis и llama.cpp server запускаются отдельно как системный сервис/процесс; notebook их не стартует в фоне.
-
-## Прочие материалы
-
